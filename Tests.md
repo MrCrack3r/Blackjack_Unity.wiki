@@ -32,7 +32,7 @@
 
 <br>
 
-### Pagrindinio meniu (Main Menu) testavimas
+### 4 Testas: Pagrindinio meniu (Main Menu) testavimas
 *Testas tikrina, ar teisingai veikia pagrindinio meniu UI elementai ir žaidimo paleidimo sekos.*
 
 | Žingsnis | Aprašymas | Tikėtinas rezultatas | Faktinis rezultatas / Statusas |
@@ -45,7 +45,7 @@
 
 <br>
 
-### Žaidimo mechanikos testavimas (Hit, Stand, Double, Split)
+### 5 Testas: Žaidimo mechanikos testavimas (Hit, Stand, Double, Split)
 *Testas tikrina, ar pagrindinės Blackjack žaidimo taisyklės ir mygtukai veikia pagal numatytą logiką.*
 
 | Žingsnis | Aprašymas | Tikėtinas rezultatas | Faktinis rezultatas / Statusas |
@@ -68,7 +68,7 @@
 
 <br>
 
-### Klaviatūros valdiklių (Shortcuts) testavimas
+### 6 Testas: Klaviatūros valdiklių (Shortcuts) testavimas
 *Testas tikrina, ar žaidimas tinkamai reaguoja į klaviatūros mygtukų paspaudimus vietoje UI mygtukų.*
 
 | Žingsnis | Aprašymas | Tikėtinas rezultatas | Faktinis rezultatas / Statusas |
@@ -93,7 +93,7 @@
 
 <br>
 
-### 9 Testas: Garso nustatymų reguliavimas „Pause“ meniu
+### 8 Testas: Garso nustatymų reguliavimas „Pause“ meniu
 *Testas tikrina, ar žaidimo metu galima sėkmingai keisti garso nustatymus per pauzės ekraną.*
 
 | Žingsnis | Aprašymas | Tikėtinas rezultatas | Faktinis rezultatas / Statusas |
