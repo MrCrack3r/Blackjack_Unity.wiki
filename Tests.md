@@ -42,3 +42,39 @@
 | **3** | Paspaudžiamas mygtukas **„SETTINGS“**. Nustatymų lange pajudinami garso slankikliai ir langas uždaromas. | Atsidaro nustatymų langas. Judinant slankiklius keičiasi žaidimo garsumas. Uždarius langą, nustatymai išlieka. | Nustatymų langas atsidaro, garsas keičiasi realiu laiku, langas sėkmingai užsidaro. (Išlaikyta) |
 | **4** | Meniu ekrane paspaudžiamas mygtukas **„START“**. | Sistema inicijuoja naują žaidimą (Run). Scena pasikeičia į `Blackjack_table_scene`. Žaidėjui sugeneruojama ir inventoriuje parodoma 1 atsitiktinė pradinė korta. | Scena sėkmingai užsikrovė, inventoriuje atsirado 1 atsitiktinė korta. (Išlaikyta) |
 | **5** | Grįžtama atgal į `Main_menu_scene` ir paspaudžiamas mygtukas **„EXIT“**. | Žaidimo aplikacija sėkmingai ir be klaidų užsidaro. | Aplikacija sėkmingai išsijungė. (Išlaikyta) |
+
+<br>
+
+### Žaidimo mechanikos testavimas (Hit, Stand, Double, Split)
+*Testas tikrina, ar pagrindinės Blackjack žaidimo taisyklės ir mygtukai veikia pagal numatytą logiką.*
+
+| Žingsnis | Aprašymas | Tikėtinas rezultatas | Faktinis rezultatas / Statusas |
+| :--- | :--- | :--- | :--- |
+| **1** | Žaidėjo ėjimo metu paspaudžiamas mygtukas **„Hit“**. | Žaidėjas gauna vieną papildomą kortą, turimų taškų suma (Score) atsinaujina ekrane. | Korta sėkmingai pridedama, taškai persiskaičiuoja. (Išlaikyta) |
+| **2** | Naudojamas **„Hit“** ir surenkama daugiau nei 21 taškas (Bust). | Žaidėjas pralaimi raundą (Bust). Jei tai buvo „Split“ ranka, pereinama prie kitos rankos. | Sistema teisingai užfiksuoja „Bust“ ir baigia ėjimą. (Išlaikyta) |
+| **3** | Naudojamas **„Hit“** ir surenkama lygiai 21 taškas. | Žaidėjo ėjimas automatiškai užbaigiamas ir pereinama į Dalintojo ėjimą (DealerTurn). | Ėjimas automatiškai perduodamas dalintojui. (Išlaikyta) |
+| **4** | Žaidėjo ėjimo metu paspaudžiamas mygtukas **„Stand“**. | Žaidėjo ėjimas baigiamas esamu taškų skaičiumi, pereinama į Dalintojo ėjimą (DealerTurn). | Žaidėjas sėkmingai sustoja, dalintojas pradeda ėjimą. (Išlaikyta) |
+| **5** | Paspaudžiamas **„Stand“** turint padalintas (Split) rankas (žaidžiant 1-a ranka). | Baigiamas 1-os rankos ėjimas, žaidimas automatiškai pereina prie 2-os rankos veiksmų. | Sėkmingai pereita prie antrosios rankos. (Išlaikyta) |
+| **6** | Paspaudžiamas **„Double“** turint tik 2 pradines kortas ir pakankamai pinigų. | Statymas padvigubinamas, žaidėjas gauna lygiai 1 papildomą kortą, ėjimas automatiškai perduodamas dalintojui. | Statymas padvigubintas, korta duota, ėjimas perduotas. (Išlaikyta) |
+| **7** | Bandoma spausti **„Double“**, kai rankoje yra daugiau nei 2 kortos. | Veiksmas neleidžiamas (mygtukas neaktyvus / nereaguoja). | Mygtukas deaktyvuotas, žaidimas ignoruoja paspaudimą. (Išlaikyta) |
+| **8** | Bandoma spausti **„Double“**, kai žaidėjui trūksta biudžeto statymo padvigubinimui. | Veiksmas blokuojamas, ekrane gali pasirodyti pranešimas apie pinigų trūkumą. | UI neleidžia padvigubinti, statymas nepasikeičia. (Išlaikyta) |
+| **9** | Po **„Double“** panaudojimo ištraukta korta viršija 21 tašką. | Žaidėjas pralaimi (Bust), raundas baigiamas ir prarandamas padvigubintas statymas. | Fiksuojamas „Bust“, prarandamas dvigubas statymas. (Išlaikyta) |
+| **10** | Paspaudžiamas **„Split“**, kai rankoje yra dvi vienodos vertės kortos. | Ranka padalinama į dvi atskiras rankas, pridedamas papildomas statymas už antrą ranką. | Kortos sėkmingai atskirtos vizualiai ir logiškai. (Išlaikyta) |
+| **11** | Bandoma naudoti **„Split“** su skirtingos vertės kortomis. | Veiksmas neleidžiamas (mygtukas neaktyvus / nereaguoja). | Sistema neleidžia atlikti padalinimo. (Išlaikyta) |
+| **12** | Bandoma naudoti **„Split“**, kai nepakanka pinigų antram statymui. | Veiksmas blokuojamas, mygtukas neaktyvus. | Split neįvyksta dėl lėšų trūkumo. (Išlaikyta) |
+| **13** | Po **„Split“** panaudojimo atliekamas **„Hit“** veiksmas. | Kortos sėkmingai traukiamos atskirai tik tai rankai, kuri tuo metu yra aktyvi. | Kortos pridedamos tik aktyviai rankai. (Išlaikyta) |
+| **14** | Po **„Split“** abi padalintos rankos viršija 21 tašką (Bust). | Raundas nedelsiant baigiamas žaidėjo pralaimėjimu, dalintojas kortų netraukia. | Raundas baigtas iškart po abiejų „Bust“. (Išlaikyta) |
+| **15** | Po **„Split“** viena ranka viršija 21 tašką, o kita ne. | Žaidimas tęsiamas su likusia aktyvia ranka, po to pereinama prie dalintojo ėjimo. | Tęsiama su antra ranka be klaidų. (Išlaikyta) |
+
+<br>
+
+### Klaviatūros valdiklių (Shortcuts) testavimas
+*Testas tikrina, ar žaidimas tinkamai reaguoja į klaviatūros mygtukų paspaudimus vietoje UI mygtukų.*
+
+| Žingsnis | Aprašymas | Tikėtinas rezultatas | Faktinis rezultatas / Statusas |
+| :--- | :--- | :--- | :--- |
+| **1** | Paspaudžiamas klavišas **„Space“** (Tarpas). | Statymų fazėje atliekamas „Deal“ veiksmas, o žaidėjo ėjimo metu – atliekamas „Hit“. | Veiksmai sėkmingai atitinka UI mygtukų „Deal“ / „Hit“ logiką. (Išlaikyta) |
+| **2** | Paspaudžiamas klavišas **„S“**. | Žaidėjo ėjimo metu atliekamas „Stand“ veiksmas. | Veiksmas atpažįstamas sėkmingai. (Išlaikyta) |
+| **3** | Paspaudžiamas klavišas **„D“**. | Žaidėjo ėjimo metu (turint 2 kortas) atliekamas „Double“ veiksmas. | Veiksmas atpažįstamas sėkmingai. (Išlaikyta) |
+| **4** | Paspaudžiami skaičių klavišai **„1–4“**. | Žaidimo metu aktyvuojamos atitinkamos inventoriaus galios (Power-ups) pagal jų poziciją. | Galios sėkmingai panaudojamos iš inventoriaus. (Išlaikyta) |
+| **5** | Spaudžiami klavišai neleidžiamu metu (pvz., „Hit“ per dalintojo ėjimą). | Sistema ignoruoja įvestį, žaidimo eiga nesutrikdoma. | Paspaudimai ignoruojami, klaidų neatsiranda. (Išlaikyta) |
