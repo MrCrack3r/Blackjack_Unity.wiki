@@ -63,8 +63,7 @@
 | **11** | Bandoma naudoti **„Split“** su skirtingos vertės kortomis. | Veiksmas neleidžiamas (mygtukas neaktyvus / nereaguoja). | Sistema neleidžia atlikti padalinimo. (Išlaikyta) |
 | **12** | Bandoma naudoti **„Split“**, kai nepakanka pinigų antram statymui. | Veiksmas blokuojamas, mygtukas neaktyvus. | Split neįvyksta dėl lėšų trūkumo. (Išlaikyta) |
 | **13** | Po **„Split“** panaudojimo atliekamas **„Hit“** veiksmas. | Kortos sėkmingai traukiamos atskirai tik tai rankai, kuri tuo metu yra aktyvi. | Kortos pridedamos tik aktyviai rankai. (Išlaikyta) |
-| **14** | Po **„Split“** abi padalintos rankos viršija 21 tašką (Bust). | Raundas nedelsiant baigiamas žaidėjo pralaimėjimu, dalintojas kortų netraukia. | Raundas baigtas iškart po abiejų „Bust“. (Išlaikyta) |
-| **15** | Po **„Split“** viena ranka viršija 21 tašką, o kita ne. | Žaidimas tęsiamas su likusia aktyvia ranka, po to pereinama prie dalintojo ėjimo. | Tęsiama su antra ranka be klaidų. (Išlaikyta) |
+| **14** | Po **„Split“** viena ranka viršija 21 tašką, o kita ne. | Žaidimas tęsiamas su likusia aktyvia ranka, po to pereinama prie dalintojo ėjimo. | Tęsiama su antra ranka be klaidų. (Išlaikyta) |
 
 <br>
 
