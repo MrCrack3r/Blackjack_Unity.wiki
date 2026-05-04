@@ -1,5 +1,4 @@
 ✅ Hit
-
 * Paspaudus Hit → pridedama korta
 * Score padidėja
 * Jei >21 → RoundOver
