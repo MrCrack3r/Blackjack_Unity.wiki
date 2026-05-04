@@ -78,3 +78,28 @@
 | **3** | Paspaudžiamas klavišas **„D“**. | Žaidėjo ėjimo metu (turint 2 kortas) atliekamas „Double“ veiksmas. | Veiksmas atpažįstamas sėkmingai. (Išlaikyta) |
 | **4** | Paspaudžiami skaičių klavišai **„1–4“**. | Žaidimo metu aktyvuojamos atitinkamos inventoriaus galios (Power-ups) pagal jų poziciją. | Galios sėkmingai panaudojamos iš inventoriaus. (Išlaikyta) |
 | **5** | Spaudžiami klavišai neleidžiamu metu (pvz., „Hit“ per dalintojo ėjimą). | Sistema ignoruoja įvestį, žaidimo eiga nesutrikdoma. | Paspaudimai ignoruojami, klaidų neatsiranda. (Išlaikyta) |
+
+<br>
+
+### 7 Testas: Galių (Power-ups) panaudojimas žaidimo metu
+*Testas tikrina, ar žaidėjas gali sėkmingai panaudoti turimas galias iš inventoriaus ir ar jos pritaiko teisingus efektus.*
+
+| Žingsnis | Aprašymas | Tikėtinas rezultatas | Faktinis rezultatas / Statusas |
+| :--- | :--- | :--- | :--- |
+| **1** | Žaidimo metu patikrinamas inventorius ekrano apačioje, kai jame yra bent viena galia (Power-up). | Galios piktograma aiškiai matoma inventoriaus UI langelyje. | Power-up piktograma matoma ir pasiekiama. (Išlaikyta) |
+| **2** | Paspaudžiama ant galios piktogramos (arba naudojamas atitinkamas klaviatūros klavišas 1–4). | Sistema užfiksuoja pasirinkimą ir galia yra aktyvuojama. | Paspaudimas užfiksuotas, galia aktyvuota. (Išlaikyta) |
+| **3** | Stebima žaidimo eiga po galios aktyvavimo. | Pritaiko galios efektą (pvz., padidėja pinigai, aktyvuojamas skydas, priverstinis laimėjimas). Žaidimo parametrai atitinkamai pasikeičia. | Efektas pritaikytas teisingai pagal kortos tipą. (Išlaikyta) |
+| **4** | Patikrinamas inventoriaus langelis po galios panaudojimo. | Panaudota korta ištrinama iš inventoriaus. UI atsinaujina (langelis tampa tuščias, informacinis tekstas/Tooltip pasislepia). | Korta pašalinta iš inventoriaus, UI atsinaujino be klaidų. (Išlaikyta) |
+
+<br>
+
+### 9 Testas: Garso nustatymų reguliavimas „Pause“ meniu
+*Testas tikrina, ar žaidimo metu galima sėkmingai keisti garso nustatymus per pauzės ekraną.*
+
+| Žingsnis | Aprašymas | Tikėtinas rezultatas | Faktinis rezultatas / Statusas |
+| :--- | :--- | :--- | :--- |
+| **1** | Žaidimo metu atidaromas „Pause“ meniu. | Meniu sėkmingai atsidaro, ekrane rodomi muzikos (Music) ir efektų (SFX) garso reguliavimo slankikliai (Sliders). | Meniu atsidarė, slankikliai matomi ir interaktyvūs. (Išlaikyta) |
+| **2** | Pakeičiama fono muzikos garsumo slankiklio reikšmė. | Fono muzikos garsumas realiu laiku pasikeičia (padidėja / sumažėja) pagal pasirinktą reikšmę. | Muzikos garsumas reaguoja į slankiklį sklandžiai. (Išlaikyta) |
+| **3** | Pakeičiama garso efektų (SFX) slankiklio reikšmė ir atliekamas veiksmas (pvz., mygtuko paspaudimas). | Garso efektų garsumas pasikeičia pagal nustatytą reikšmę. | SFX garsumas sėkmingai pakeistas. (Išlaikyta) |
+| **4** | Slankiklis nutempiamas iki pat minimumo (arba paspaudžiamas nutildymo/Mute mygtukas, jei toks yra). | Atitinkamas garsas visiškai nutildomas (Mute). | Garsas sėkmingai ir visiškai nutildytas. (Išlaikyta) |
+| **5** | Uždarius ir vėl atidarius „Pause“ meniu, patikrinama nustatymų būsena. | Garso nustatymai išlieka tokie, kokius vartotojas paliko (negrįžta į pradinius). | Garsumo nustatymai sėkmingai išsaugomi. (Išlaikyta) |
