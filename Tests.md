@@ -88,7 +88,7 @@
 | **1** | Žaidimo metu patikrinamas inventorius ekrano apačioje, kai jame yra bent viena galia (Power-up). | Galios piktograma aiškiai matoma inventoriaus UI langelyje. | Power-up piktograma matoma ir pasiekiama. (Išlaikyta) |
 | **2** | Paspaudžiama ant galios piktogramos (arba naudojamas atitinkamas klaviatūros klavišas 1–4). | Sistema užfiksuoja pasirinkimą ir galia yra aktyvuojama. | Paspaudimas užfiksuotas, galia aktyvuota. (Išlaikyta) |
 | **3** | Stebima žaidimo eiga po galios aktyvavimo. | Pritaiko galios efektą (pvz., padidėja pinigai, aktyvuojamas skydas, priverstinis laimėjimas). Žaidimo parametrai atitinkamai pasikeičia. | Efektas pritaikytas teisingai pagal kortos tipą. (Išlaikyta) |
-| **4** | Patikrinamas inventoriaus langelis po galios panaudojimo. | Panaudota korta ištrinama iš inventoriaus. UI atsinaujina (langelis tampa tuščias, informacinis tekstas/Tooltip pasislepia). | Korta pašalinta iš inventoriaus, UI atsinaujino be klaidų. (Išlaikyta) |
+| **4** | Patikrinamas inventoriaus langelis po galios panaudojimo. | Panaudota korta ištrinama iš inventoriaus. UI atsinaujina. | Korta pašalinta iš inventoriaus, UI atsinaujino be klaidų. (Išlaikyta) |
 
 <br>
 
