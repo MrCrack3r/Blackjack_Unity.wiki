@@ -100,5 +100,5 @@
 | **1** | Žaidimo metu atidaromas „Pause“ meniu. | Meniu sėkmingai atsidaro, ekrane rodomi muzikos (Music) ir efektų (SFX) garso reguliavimo slankikliai (Sliders). | Meniu atsidarė, slankikliai matomi ir interaktyvūs. (Išlaikyta) |
 | **2** | Pakeičiama fono muzikos garsumo slankiklio reikšmė. | Fono muzikos garsumas realiu laiku pasikeičia (padidėja / sumažėja) pagal pasirinktą reikšmę. | Muzikos garsumas reaguoja į slankiklį sklandžiai. (Išlaikyta) |
 | **3** | Pakeičiama garso efektų (SFX) slankiklio reikšmė ir atliekamas veiksmas (pvz., mygtuko paspaudimas). | Garso efektų garsumas pasikeičia pagal nustatytą reikšmę. | SFX garsumas sėkmingai pakeistas. (Išlaikyta) |
-| **4** | Slankiklis nutempiamas iki pat minimumo (arba paspaudžiamas nutildymo/Mute mygtukas, jei toks yra). | Atitinkamas garsas visiškai nutildomas (Mute). | Garsas sėkmingai ir visiškai nutildytas. (Išlaikyta) |
+| **4** | Slankiklis nutempiamas iki pat minimumo. | Atitinkamas garsas visiškai nutildomas (Mute). | Garsas sėkmingai ir visiškai nutildytas. (Išlaikyta) |
 | **5** | Uždarius ir vėl atidarius „Pause“ meniu, patikrinama nustatymų būsena. | Garso nustatymai išlieka tokie, kokius vartotojas paliko (negrįžta į pradinius). | Garsumo nustatymai sėkmingai išsaugomi. (Išlaikyta) |
