@@ -29,3 +29,16 @@
 | **1** | Praeinamas 1-as raundas ir užeinama į parduotuvę. Įsimenamos kortų bazinės kainos (pvz., kortos kainuoja $200). | Parduotuvėje kortos kainuoja savo standartinę (bazinę) kainą. | Užfiksuotos bazinės kainos ($200/$150). (Išlaikyta) |
 | **2** | Žaidžiama toliau, pasiekiamas 3-ias (arba vėlesnis) raundas ir vėl užeinama į parduotuvę. | Parduotuvė sėkmingai užsikrauna. | Parduotuvė sėkmingai atidaryta 3-iame raunde. (Išlaikyta) |
 | **3** | Patikrinamos sugeneruotų kortų ir gyvybių („Extra life“) kainos. | Kortų kainos yra pastebimai didesnės nei 1-ame raunde, nes pritaikytas numatytas kainų augimo daugiklis (kainos didesnės nei $200). | Kortų kainos padidėjusios (pvz., kainuoja $280), matematikos logika veikia. (Išlaikyta) |
+
+<br>
+
+### Pagrindinio meniu (Main Menu) testavimas
+*Testas tikrina, ar teisingai veikia pagrindinio meniu UI elementai ir žaidimo paleidimo sekos.*
+
+| Žingsnis | Aprašymas | Tikėtinas rezultatas | Faktinis rezultatas / Statusas |
+| :--- | :--- | :--- | :--- |
+| **1** | Žaidimo aplikacija paleidžiama iš naujo, sulaukiama, kol užsikraus `Main_menu_scene` ekranas. | Meniu užsikrauna sėkmingai. Visi UI elementai (logotipas, veikėjas, 6 mygtukai) matomi teisingose pozicijose ir yra interaktyvūs (reaguoja į pelės užvedimą). | Visi UI elementai užsikrovė ir reaguoja į pelę. (Išlaikyta) |
+| **2** | Paspaudžiamas mygtukas **„RULES“** ir po to žalias mygtukas **„Learn about powerups!“**. | Atsidaro atitinkami informaciniai langai. Tekstas juose yra įskaitomas, slankiojimo (Scroll) funkcija veikia sklandžiai. Langus galima uždaryti. | Informaciniai langai atsidarė, tekstas įskaitomas, uždarymo mygtukai veikia. (Išlaikyta) |
+| **3** | Paspaudžiamas mygtukas **„SETTINGS“**. Nustatymų lange pajudinami garso slankikliai ir langas uždaromas. | Atsidaro nustatymų langas. Judinant slankiklius keičiasi žaidimo garsumas. Uždarius langą, nustatymai išlieka. | Nustatymų langas atsidaro, garsas keičiasi realiu laiku, langas sėkmingai užsidaro. (Išlaikyta) |
+| **4** | Meniu ekrane paspaudžiamas mygtukas **„START“**. | Sistema inicijuoja naują žaidimą (Run). Scena pasikeičia į `Blackjack_table_scene`. Žaidėjui sugeneruojama ir inventoriuje parodoma 1 atsitiktinė pradinė korta. | Scena sėkmingai užsikrovė, inventoriuje atsirado 1 atsitiktinė korta. (Išlaikyta) |
+| **5** | Grįžtama atgal į `Main_menu_scene` ir paspaudžiamas mygtukas **„EXIT“**. | Žaidimo aplikacija sėkmingai ir be klaidų užsidaro. | Aplikacija sėkmingai išsijungė. (Išlaikyta) |
