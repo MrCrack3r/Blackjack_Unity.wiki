@@ -17,7 +17,7 @@ Pagrindinis meniu yra žaidėjo vartai į žaidimą. Jis sukurtas išlaikant vie
 
 Žaidimo garso sistema yra lanksti. Ją galima valdyti per nustatymų meniu.
 
-<img width="1192" height="665" alt="image" src="https://github.com/user-attachments/assets/160f80a5-215a-49ed-9b8d-a8a5cc8cf26f" />
+<img width="1192" height="565" alt="image" src="https://github.com/user-attachments/assets/160f80a5-215a-49ed-9b8d-a8a5cc8cf26f" />
 
 * **Muzikos garsumas:** Slankiklis leidžia reguliuoti foninės muzikos stiprumą. Pakeitimai girdimi realiu laiku. Tai leidžia žaidėjui rasti idealų balansą.
 * **Efektų garsumas:** Atskiras slankiklis reguliuoja interakcijų garsus. Jis keičia kortų dalinimo, žetonų kritimo ir mygtukų paspaudimų garsumą.
@@ -27,7 +27,7 @@ Pagrindinis meniu yra žaidėjo vartai į žaidimą. Jis sukurtas išlaikant vie
 
 Prasidėjus žaidimo sesijai visas dėmesys skiriamas aiškumui. Ekranas neapkrautas nereikalingomis detalėmis. Žaidėjas vienu žvilgsniu gauna visą kritinę informaciją. Sąsaja suskirstyta į keturias strategines zonas.
 
-<img width="1196" height="667" alt="image" src="https://github.com/user-attachments/assets/9d468810-3e67-4ec4-9a9f-aacf47133ec9" />
+<img width="1196" height="567" alt="image" src="https://github.com/user-attachments/assets/9d468810-3e67-4ec4-9a9f-aacf47133ec9" />
 
 **Būsenos zona**
 Kairiajame viršutiniame kampe atvaizduojamos širdelės. Tai pagrindinis išgyvenimo rodiklis. Praradus raundą viena širdelė dingsta. Ekranas pateikia raudono blykstelėjimo efektą ir garsinį signalą. Ekrano centre aktyvuojasi tekstinis laukas svarbiems pranešimams.
