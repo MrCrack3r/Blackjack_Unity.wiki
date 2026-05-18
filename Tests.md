@@ -110,10 +110,10 @@
 
 | Žingsnis | Aprašymas | Tikėtinas rezultatas | Realus rezultatas |
 | :--- | :--- | :--- | :--- |
-| **1** | Žaidžiama tol, kol prarandama paskutinė žaidėjo gyvybė (širdelė). | Žaidimas užfiksuoja gyvybių pabaigą. Išjungiamas stalas ir užkraunamas „End_screen“. | Užfiksuota mirtis, sėkmingai užkrautas End Screen. **(Išlaikyta)** |
-| **2** | Atliekami statymai tol, kol žaidėjo biudžetas tampa mažesnis už minimalų statymą. | Žaidimas užfiksuoja bankrotą ir užkrauna „End_screen“ ekraną. | Užfiksuotas bankrotas, sėkmingai užkrautas End Screen. **(Išlaikyta)** |
-| **3** | „End_screen“ ekrane paspaudžiamas mygtukas **„Main Menu“**. | Žaidimas perkelia žaidėją į pagrindinio meniu sceną. | Grįžta į meniu sklandžiai. **(Išlaikyta)** |
-| **4** | „End_screen“ ekrane paspaudžiamas mygtukas **„Deal Again“**. | Žaidimas perkelia atgal į stalą. `RunManager` atstato gyvybes (3), pradinį biudžetą ir išduoda pradinius Power-ups. | Scena perkrauta, gyvybės ir pinigai atstatyti. **(Išlaikyta)** |
+| **1** | Žaidžiama tol, kol prarandama paskutinė žaidėjo gyvybė (širdelė). | Žaidimas užfiksuoja gyvybių pabaigą. Išjungiamas stalas ir užkraunamas „End_screen“. | Užfiksuota mirtis, sėkmingai užkrautas End Screen. |
+| **2** | Atliekami statymai tol, kol žaidėjo biudžetas tampa mažesnis už minimalų statymą. | Žaidimas užfiksuoja bankrotą ir užkrauna „End_screen“ ekraną. | Užfiksuotas bankrotas, sėkmingai užkrautas End Screen. |
+| **3** | „End_screen“ ekrane paspaudžiamas mygtukas **„Main Menu“**. | Žaidimas perkelia žaidėją į pagrindinio meniu sceną. | Grįžta į meniu sklandžiai. |
+| **4** | „End_screen“ ekrane paspaudžiamas mygtukas **„Deal Again“**. | Žaidimas perkelia atgal į stalą. `RunManager` atstato gyvybes (3), pradinį biudžetą ir išduoda pradinius Power-ups. | Scena perkrauta, gyvybės ir pinigai atstatyti. |
 
 ---
 
@@ -122,9 +122,9 @@
 
 | Žingsnis | Aprašymas | Tikėtinas rezultatas | Realus rezultatas |
 | :--- | :--- | :--- | :--- |
-| **1** | Žaidėjas surenka saugų taškų skaičių ir paspaudžia **„Stand“**. | Dalintojas atverčia paslėptą kortą ir traukia naujas tol, kol surenka 17 ar daugiau taškų. | Dalintojas sėkmingai atverčia ir traukia kortas iki >= 17. **(Išlaikyta)** |
-| **2** | Žaidėjas laimi partiją (surenka daugiau už Dalintoją, arba Dalintojas gauna „Bust“). | Prie žaidėjo biudžeto pridedama laimėta suma (statymas x2). Raundo progresas padidėja. | Pinigai (x2) sėkmingai pridėti prie biudžeto. **(Išlaikyta)** |
-| **3** | Įvyksta lygiosios („Push“). | Žaidėjui grąžinamas jo atliktas statymas. Gyvybės neatimamos. | Lygiosios užfiksuotos, statymas grąžintas be nuostolių. **(Išlaikyta)** |
+| **1** | Žaidėjas surenka saugų taškų skaičių ir paspaudžia **„Stand“**. | Dalintojas atverčia paslėptą kortą ir traukia naujas tol, kol surenka 17 ar daugiau taškų. | Dalintojas sėkmingai atverčia ir traukia kortas iki >= 17. |
+| **2** | Žaidėjas laimi partiją (surenka daugiau už Dalintoją, arba Dalintojas gauna „Bust“). | Prie žaidėjo biudžeto pridedama laimėta suma (statymas x2). Raundo progresas padidėja. | Pinigai (x2) sėkmingai pridėti prie biudžeto. |
+| **3** | Įvyksta lygiosios („Push“). | Žaidėjui grąžinamas jo atliktas statymas. Gyvybės neatimamos. | Lygiosios užfiksuotos, statymas grąžintas be nuostolių. |
 
 ---
 
@@ -133,7 +133,7 @@
 
 | Žingsnis | Aprašymas | Tikėtinas rezultatas | Realus rezultatas |
 | :--- | :--- | :--- | :--- |
-| **1** | Žaidimo metu prarandama partija (Dealer won arba Bust). | Viena širdelė (gyvybė) vizualiai dingsta iš ekrano iškart pasibaigus partijai. | Gyvybės UI atsinaujino iškart po pralaimėjimo. **(Išlaikyta)** |
-| **2** | Pasibaigus partijai, stebimas progreso tekstas. | Tekstas automatiškai pasikeičia (pvz., iš „Hand 1/3“ į „Hand 2/3“). | Tekstas sėkmingai inkrementuotas. **(Išlaikyta)** |
-| **3** | Užvedamas pelės žymeklis (Hover) ant parduotuvėje (arba inventoriuje) esančios galios ikonos. | Atsiranda informacinis langelis („Tooltip“) su išsamiu galios aprašymu. | Tooltip funkcija veikia, tekstas matomas. **(Išlaikyta)** |
-| **4** | Pelės žymeklis patraukiamas nuo ikonos. | Informacinis langelis („Tooltip“) nedelsiant pradingsta. | Tooltip tvarkingai pasislepia nuvedus pelę. **(Išlaikyta)** |
+| **1** | Žaidimo metu prarandama partija (Dealer won arba Bust). | Viena širdelė (gyvybė) vizualiai dingsta iš ekrano iškart pasibaigus partijai. | Gyvybės UI atsinaujino iškart po pralaimėjimo. |
+| **2** | Pasibaigus partijai, stebimas progreso tekstas. | Tekstas automatiškai pasikeičia (pvz., iš „Hand 1/3“ į „Hand 2/3“). | Tekstas sėkmingai inkrementuotas.  |
+| **3** | Užvedamas pelės žymeklis (Hover) ant parduotuvėje (arba inventoriuje) esančios galios ikonos. | Atsiranda informacinis langelis („Tooltip“) su išsamiu galios aprašymu. | Tooltip funkcija veikia, tekstas matomas. |
+| **4** | Pelės žymeklis patraukiamas nuo ikonos. | Informacinis langelis („Tooltip“) nedelsiant pradingsta. | Tooltip tvarkingai pasislepia nuvedus pelę. |
