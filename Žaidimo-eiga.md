@@ -18,14 +18,16 @@ Kiekvienas etapas susideda iš aiškių žingsnių:
 ## Apsipirkimas
 Po kiekvieno sėkmingo raundo pereinate į parduotuvę. Čia galite išleisti laimėtus pinigus.
 
-[ĮKELTI NUOTRAUKĄ: Parduotuvės nuotrauka]
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/d096a55c-271b-4870-8184-f805954ecd49" />
+
 
 Parduotuvėje galite atkurti prarastas gyvybes. Taip pat galite nusipirkti specialias kortas. Šios kortos dedamos į jūsų inventorių ekrano apačioje. Jas galite panaudoti bet kuriame ateities raunde paspaudę ant atitinkamo langelio. Atsiminkite, kad prekių kainos nuolat auga.
 
 ## Sunkesni etapai
 Žaidimas nestovi vietoje. Kas trečią raundą taisyklės tampa griežtesnės.
 
-[ĮKELTI NUOTRAUKĄ: Boso raundo nuotrauka]
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/71873fc5-7d14-44a8-a838-84acad486632" />
+
 
 Prasidėjus sunkiam etapui pasikeičia aplinkos spalvos. Jums pritaikomi apribojimai. Pavyzdžiui, gali būti uždrausta dvigubinti statymą. Tokiems raundams būtina ruoštis iš anksto ir naudoti inventoriuje sukauptas apsaugos kortas.
 
