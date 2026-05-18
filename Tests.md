@@ -1,7 +1,7 @@
 ### 1 Testas: Kortos pirkimas turint pakankamai biudžeto
 *Testas tikrina, ar žaidėjas gali sėkmingai nusipirkti kortą (PowerUp) turint pakankamai žaidimo pinigų.*
 
-| Žingsnis | Aprašymas | Tikėtinas rezultatas | Faktinis rezultatas / Statusas |
+| Žingsnis | Aprašymas | Tikėtinas rezultatas | Realus rezultatas |
 | :--- | :--- | :--- | :--- |
 | **1** | Įjungiamas parduotuvės („SHOP“) langas po baigto raundo. | Parduotuvė užsikrauna, ekrane rodomas teisingas žaidėjo turimas biudžetas (pvz., $210). | Parduotuvė užsikrovė, biudžetas rodomas teisingai, sugeneruotos 4 kortos. (Išlaikyta) |
 | **2** | Paspaudžiamas mygtukas „Buy“ po korta (pvz., „Extra life“ už $150), kurios kaina yra mažesnė arba lygi turimam biudžetui ($210). | Korta perkama. Žaidėjo biudžetas ekrane iškart sumažėja kortos kainos suma (lieka $60). Korta dingsta iš parduotuvės arba tampa neaktyvi. | Korta nupirkta, pinigai tiksliai nuskaičiuoti (liko $60), prekė dingo iš pasirinkimų. (Išlaikyta) |
