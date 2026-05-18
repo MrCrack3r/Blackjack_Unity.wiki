@@ -14,7 +14,7 @@ Kortos nuo dviejų iki dešimties vertos savo nominalo. Veidinės kortos vertos 
 
 Po kiekvieno sėkmingo raundo sistema užkrauna parduotuvės ekraną. Tai vieta strateginiams sprendimams priimti.
 
-[ĮKELTI NUOTRAUKĄ: Parduotuvės ekranas]
+<img width="1060" height="589" alt="image" src="https://github.com/user-attachments/assets/09f0c2f9-2761-4038-af44-ffcf420c64e1" />
 
 Lentynose sugeneruojamos atsitiktinės specialios kortos. Gyvybės atstatymo prekė visada turi garantuotą ir pastovią vietą. 
 
