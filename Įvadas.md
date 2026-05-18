@@ -6,7 +6,7 @@ Sėkmingas žaidimo dizainas prasideda nuo intuityvaus valdymo. Šiame puslapyje
 
 Pagrindinis meniu yra žaidėjo vartai į žaidimą. Jis sukurtas išlaikant vientisą tamsią kazino stilistiką. Mes atsisakėme standartinių ir neapipavidalintų elementų.
 
-<img width="1192" height="568" alt="image" src="https://github.com/user-attachments/assets/d1e07cac-fb31-4eb0-b32d-31c8ccc28b5b" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/d1e07cac-fb31-4eb0-b32d-31c8ccc28b5b" />
 
 * **Pradėti žaidimą:** Mygtukas aktyvuoja naują sesiją. Sistema fone nustato pradines žaidėjo gyvybes ir pradinį biudžetą.
 * **Taisyklės:** Atidaro informacinį skydelį. Ten naujokams detaliai paaiškinamos kortų vertės ir galimų veiksmų prasmės. Langas turi slankiojimo funkcionalumą ilgam tekstui.
