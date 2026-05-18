@@ -103,16 +103,37 @@
 | **4** | Slankiklis nutempiamas iki pat minimumo. | Atitinkamas garsas visiškai nutildomas (Mute). | Garsas sėkmingai ir visiškai nutildytas. |
 | **5** | Uždarius ir vėl atidarius „Pause“ meniu, patikrinama nustatymų būsena. | Garso nustatymai išlieka tokie, kokius vartotojas paliko (negrįžta į pradinius). | Garsumo nustatymai sėkmingai išsaugomi. |
 
-<html>
-<body>
-<!--StartFragment--><h3 _ngcontent-ng-c415364509="" class="ng-star-inserted" style="box-sizing: border-box; margin: 0px; color: rgb(212, 212, 212); font-family: Inter, sans-serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(25, 25, 25); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><span _ngcontent-ng-c415364509="" class="ng-star-inserted" style="box-sizing: border-box;">9 Testas: Žaidimo pabaigos („Game Over“) ir „End Screen“ veikimas</span></h3><p _ngcontent-ng-c415364509="" class="ng-star-inserted" style="box-sizing: border-box; font-size: 14px; line-height: 21px; font-family: Inter, sans-serif; font-optical-sizing: auto; font-weight: 400; margin-bottom: 18px; color: rgb(212, 212, 212); font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(25, 25, 25); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><ms-cmark-node _ngcontent-ng-c415364509="" _nghost-ng-c415364509="" style="box-sizing: border-box; display: contents;"><span _ngcontent-ng-c415364509="" class="ng-star-inserted" style="box-sizing: border-box; font-style: italic;"><ms-cmark-node _ngcontent-ng-c415364509="" _nghost-ng-c415364509="" style="box-sizing: border-box; display: contents;"><span _ngcontent-ng-c415364509="" class="ng-star-inserted" style="box-sizing: border-box;">Testas tikrina, ar žaidimas teisingai užfiksuoja pralaimėjimo sąlygas (bankrotą arba gyvybių praradimą) ir leidžia žaidėjui pradėti iš naujo.</span></ms-cmark-node></span></ms-cmark-node></p><div _ngcontent-ng-c415364509="" class="table-container ng-star-inserted" style="box-sizing: border-box; font-family: Inter, sans-serif; font-optical-sizing: auto; font-size: 14px; font-weight: 400; line-height: 21px; margin-bottom: 16px; max-width: 100%; overflow: auto hidden; color: rgb(212, 212, 212); font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(25, 25, 25); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">
-Žingsnis | Aprašymas | Tikėtinas rezultatas | Realus rezultatas
--- | -- | -- | --
-1 | Žaidžiama tol, kol prarandama paskutinė žaidėjo gyvybė (širdelė). | Žaidimas užfiksuoja gyvybių pabaigą. Išjungiamas Blackjack stalas ir automatiškai užkraunamas „End_screen“ (Game Over) ekranas. |  
-2 | Alternatyvus testas: atliekami statymai tol, kol žaidėjo biudžetas tampa mažesnis už minimalų statymą. | Žaidimas užfiksuoja bankrotą ir užkrauna „End_screen“ ekraną. |  
-3 | „End_screen“ ekrane paspaudžiamas mygtukas „Main Menu“. | Žaidimas perkelia žaidėją į pagrindinio meniu sceną. |  
-4 | „End_screen“ ekrane paspaudžiamas mygtukas „Deal Again“ (arba Restart). | Žaidimas perkelia atgal į Blackjack stalą. RunManager atstato gyvybes (3), pradinį biudžetą ir duoda naujas 3 pradinius Power-ups. |  
+---
 
-</div><!--EndFragment-->
-</body>
-</html>
+### 9 Testas: Žaidimo pabaigos („Game Over“) ir „End Screen“ veikimas
+*Testas tikrina, ar žaidimas teisingai užfiksuoja pralaimėjimo sąlygas ir leidžia žaidėjui pradėti iš naujo.*
+
+| Žingsnis | Aprašymas | Tikėtinas rezultatas | Realus rezultatas |
+| :--- | :--- | :--- | :--- |
+| **1** | Žaidžiama tol, kol prarandama paskutinė žaidėjo gyvybė (širdelė). | Žaidimas užfiksuoja gyvybių pabaigą. Išjungiamas stalas ir užkraunamas „End_screen“. | |
+| **2** | Atliekami statymai tol, kol žaidėjo biudžetas tampa mažesnis už minimalų statymą. | Žaidimas užfiksuoja bankrotą ir užkrauna „End_screen“ ekraną. | |
+| **3** | „End_screen“ ekrane paspaudžiamas mygtukas **„Main Menu“**. | Žaidimas perkelia žaidėją į pagrindinio meniu sceną. | |
+| **4** | „End_screen“ ekrane paspaudžiamas mygtukas **„Deal Again“**. | Žaidimas perkelia atgal į stalą. `RunManager` atstato gyvybes (3), pradinį biudžetą ir išduoda pradinius Power-ups. | |
+
+---
+
+### 10 Testas: Dalintojo (Dealer) logika ir išmokėjimai
+*Testas tikrina, ar kompiuteris teisingai žaidžia savo ėjimą ir ar matematikos logika po partijos veikia be klaidų.*
+
+| Žingsnis | Aprašymas | Tikėtinas rezultatas | Realus rezultatas |
+| :--- | :--- | :--- | :--- |
+| **1** | Žaidėjas surenka saugų taškų skaičių ir paspaudžia **„Stand“**. | Dalintojas atverčia paslėptą kortą ir traukia naujas tol, kol surenka 17 ar daugiau taškų. | |
+| **2** | Žaidėjas laimi partiją (surenka daugiau už Dalintoją, arba Dalintojas gauna „Bust“). | Prie žaidėjo biudžeto pridedama laimėta suma (statymas x2). Raundo progresas padidėja. | |
+| **3** | Įvyksta lygiosios („Push“). | Žaidėjui grąžinamas jo atliktas statymas. Gyvybės neatimamos. | |
+
+---
+
+### 11 Testas: Dinaminio UI ir „Tooltips“ veikimas
+*Testas tikrina, ar vizualinė informacija žaidėjui atsinaujina realiu laiku ir ar veikia pagalbinių tekstų sistema.*
+
+| Žingsnis | Aprašymas | Tikėtinas rezultatas | Realus rezultatas |
+| :--- | :--- | :--- | :--- |
+| **1** | Žaidimo metu prarandama partija (Dealer won arba Bust). | Viena širdelė (gyvybė) vizualiai dingsta iš ekrano iškart pasibaigus partijai. | |
+| **2** | Pasibaigus partijai, stebimas progreso tekstas. | Tekstas automatiškai pasikeičia (pvz., iš „Hand 1/3“ į „Hand 2/3“). | |
+| **3** | Užvedamas pelės žymeklis (Hover) ant parduotuvėje (arba inventoriuje) esančios galios ikonos. | Atsiranda informacinis langelis („Tooltip“) su išsamiu galios aprašymu. | |
+| **4** | Pelės žymeklis patraukiamas nuo ikonos. | Informacinis langelis („Tooltip“) nedelsiant pradingsta. | |
