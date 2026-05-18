@@ -2,7 +2,8 @@
 
 Šis gidas paaiškina visą žaidimo eigą nuo pirmo statymo iki pabaigos.
 
-[ĮKELTI NUOTRAUKĄ: Žaidimo stalo nuotrauka]
+<img width="1085" height="611" alt="image" src="https://github.com/user-attachments/assets/302413f1-f5ed-4e19-99e0-b6995bc4f61d" />
+
 
 ## Žaidimo tikslas
 Pagrindinis tikslas yra išgyventi kuo daugiau raundų. Turite rinkti kortas taip, kad jų suma būtų kuo arčiau dvidešimt vieno taško, bet jo neviršytų. Privalote nugalėti dalintoją ir išsaugoti savo turimas gyvybes.
