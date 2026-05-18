@@ -20,6 +20,7 @@
 Dešinėje pusėje esančiame meniu rasite visą projekto struktūrą. Ji suskirstyta į loginius blokus:
 * **Įvadas:** Meniu navigacija, nustatymai ir vartotojo sąsaja.
 * **Mechanikos:** Kortų taisyklės, ekonomikos algoritmai ir specialių kortų veikimas.
+
 * **Strategijos:** Biudžeto valdymas ir pasiruošimas boso raundams.
 * **Architektūra:** Kodo struktūra, moduliai ir sistemų sąveika.
 * **Testavimas:** Kokybės užtikrinimo ataskaitos ir testavimo scenarijai.
