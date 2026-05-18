@@ -14,7 +14,7 @@ Kortos nuo dviejų iki dešimties vertos savo nominalo. Veidinės kortos vertos 
 
 Po kiekvieno sėkmingo raundo sistema užkrauna parduotuvės ekraną. Tai vieta strateginiams sprendimams priimti.
 
-<img width="800" alt="image" src="https://github.com/user-attachments/assets/09f0c2f9-2761-4038-af44-ffcf420c64e1" />
+<img width="1060" height="589" alt="image" src="https://github.com/user-attachments/assets/09f0c2f9-2761-4038-af44-ffcf420c64e1" />
 
 Lentynose sugeneruojamos atsitiktinės specialios kortos. Gyvybės atstatymo prekė visada turi garantuotą ir pastovią vietą. 
 
@@ -26,7 +26,7 @@ Parduotuvėje veikia nematomas saugumo patikrinimas. Žaidėjas privalo turėti 
 
 Ribotas keturių vietų inventorius skatina žaidėją atidžiai rinktis prekes. 
 
-<img width="441" height="127" alt="image" src="https://github.com/user-attachments/assets/a69cb04d-a4ef-4d3a-9718-91d98f3dacc4" />
+<img width="407" height="127" alt="image" src="https://github.com/user-attachments/assets/ad882a63-1e46-4296-9b14-97182f780c82" />
 
 * **Papildoma gyvybė:** Neužima vietos inventoriuje. Sumokėjus kainą iškart atkuriama viena prarasta širdelė.
 * **Skydas:** Saugoma inventoriuje. Aktyvavus raundo metu, sistema uždeda apsaugą. Pralaimėjus tą raundą pinigai prarandami, tačiau gyvybė išsaugoma.
@@ -39,6 +39,6 @@ Sukurta lanksti inventoriaus valdymo sistema. Parduotuvės ekrane žaidėjas gal
 
 Žaidimo algoritmas nuolat stebi raundų skaičių. Pagrindinis išgyvenimo elementas yra periodiškas sunkumo padidėjimas kas tris raundus.
 
-[ĮKELTI NUOTRAUKĄ: Žaidimo stalas boso raundo metu]
+<img width="1077" height="608" alt="image" src="https://github.com/user-attachments/assets/659d62ee-d8e0-414c-b260-478c29d0d107" />
 
 Prasidėjus boso raundui sistema pakeičia scenos apšvietimą ir parodo įspėjamąjį tekstą. Žaidėjas iškart supranta pasikeitusias taisykles. Šiame etape pritaikomas algoritminis apribojimas. Žaidėjui gali būti uždrausta dvigubinti statymą. Sistema gali pakeisti lygiųjų taisyklę ir automatiškai priskirti pergalę dyleriui. Išgyvenus šį etapą taisyklės ir vizualiniai efektai grąžinami į normalią būseną.
