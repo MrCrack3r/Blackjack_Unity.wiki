@@ -1,10 +1,10 @@
 # Sveiki atvykę į "Bl4ckj4ck" Wiki
 
-**Komandos nariai ir atsakomybės:**
-* Nedas Račickas – Pagrindinis programuotojas ir architektūros kūrėjas.
-* Andrijus Janušaitis – Žaidimo logikos programuotojas ir testuotojas.
-* Domantas Pocius – Ekonomikos balansuotojas ir dizaineris.
-* Augustas Jurkunas - Testuotojas ir klaidų taisytojas.
+**Komandos nariai:**
+* Nedas Račickas
+* Andrijus Janušaitis
+* Domantas Pocius
+* Augustas Jurkunas
 
 <img width="1197" height="571" alt="image" src="https://github.com/user-attachments/assets/bc13249b-e673-49f0-88b5-d185d9cc37ee" />
 
