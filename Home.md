@@ -1,4 +1,4 @@
-# Sveiki atvykę į Roguelike Blackjack Wiki
+# Sveiki atvykę į "Bl4ckj4ck" Wiki
 
 **Komandos nariai ir atsakomybės:**
 * Nedas Račickas – Pagrindinis programuotojas ir architektūros kūrėjas.
