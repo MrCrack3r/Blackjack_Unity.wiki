@@ -1,11 +1,12 @@
 # Sveiki atvykę į Roguelike Blackjack Wiki
 
 **Komandos nariai ir atsakomybės:**
-* Vardenis Pavardenis – Pagrindinis programuotojas ir architektūros kūrėjas.
-* Vardenis Pavardenis – Žaidimo logikos programuotojas ir testuotojas.
-* Vardenis Pavardenis – Ekonomikos balansuotojas ir dizaineris.
+* Nedas Račickas – Pagrindinis programuotojas ir architektūros kūrėjas.
+* Andrijus Janušaitis – Žaidimo logikos programuotojas ir testuotojas.
+* Domantas Pocius – Ekonomikos balansuotojas ir dizaineris.
+* Augustas Jurkunas - Testuotojas ir klaidų taisytojas.
 
-[ĮKELTI NUOTRAUKĄ: Pagrindinio meniu nuotrauka]
+<img width="1197" height="571" alt="image" src="https://github.com/user-attachments/assets/bc13249b-e673-49f0-88b5-d185d9cc37ee" />
 
 Ši dokumentacija yra išsami projekto techninė ir dizaino enciklopedija. Projektas sukurtas siekiant sujungti tradicinio kazino kortų žaidimo ramybę ir išgyvenimo žanro įtampą. Žaidėjas nėra tik pasyvus kortų traukėjas. Jis privalo tapti strategu. Žaidėjas turi valdyti ribotą biudžetą, priimti kritinius sprendimus dinaminėje parduotuvėje ir ruoštis nuolat sunkėjantiems etapams.
 
