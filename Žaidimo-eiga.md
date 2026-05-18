@@ -2,7 +2,7 @@
 
 Šis gidas paaiškina visą žaidimo eigą nuo pirmo statymo iki pabaigos.
 
-<img width="1085" height="611" alt="image" src="https://github.com/user-attachments/assets/302413f1-f5ed-4e19-99e0-b6995bc4f61d" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/302413f1-f5ed-4e19-99e0-b6995bc4f61d" />
 
 
 ## Žaidimo tikslas
