@@ -2,7 +2,7 @@
 
 Šis skyrius skirtas projekto kodo struktūrai ir sistemų integracijai apžvelgti. Žaidimas kurtas atsižvelgiant į kodo moduliarumą. Tai leidžia ateityje lengvai pridėti naujas kortas ar žaidimo mechanikas.
 
-<img width="1536" height="615" alt="image" src="https://github.com/user-attachments/assets/f7d25b92-d4c3-4e99-9247-d18176d5e0ca" />
+<img width="1536" height="515" alt="image" src="https://github.com/user-attachments/assets/f7d25b92-d4c3-4e99-9247-d18176d5e0ca" />
 
 ## Bendra informacija
 
