@@ -6,7 +6,7 @@
 * Domantas Pocius
 * Augustas Jurkunas
 
-<img width="1197" height="571" alt="image" src="https://github.com/user-attachments/assets/bc13249b-e673-49f0-88b5-d185d9cc37ee" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/bc13249b-e673-49f0-88b5-d185d9cc37ee" />
 
 Ši dokumentacija yra išsami projekto techninė ir dizaino enciklopedija. Projektas sukurtas siekiant sujungti tradicinio kazino kortų žaidimo ramybę ir išgyvenimo žanro įtampą. Žaidėjas nėra tik pasyvus kortų traukėjas. Jis privalo tapti strategu. Žaidėjas turi valdyti ribotą biudžetą, priimti kritinius sprendimus dinaminėje parduotuvėje ir ruoštis nuolat sunkėjantiems etapams.
 
