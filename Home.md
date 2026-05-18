@@ -1,34 +1,25 @@
-# Sveiki atvykę į [Žaidimo Pavadinimas] Projekto Wiki!
+# Sveiki atvykę į Roguelike Blackjack Wiki
 
-**Komandos nariai ir atsakomybės:** * **[Tavo Vardas Pavardė]** – *Lead Developer, System Architecture, UI/UX Implementation*
-* **[Vardas Pavardė]** – *Game Logic, QA Testing, Mechanics Integration*
-* **[Vardas Pavardė]** – *Economy Balancing, Asset Management*
+**Komandos nariai ir atsakomybės:**
+* Vardenis Pavardenis – Pagrindinis programuotojas ir architektūros kūrėjas.
+* Vardenis Pavardenis – Žaidimo logikos programuotojas ir testuotojas.
+* Vardenis Pavardenis – Ekonomikos balansuotojas ir dizaineris.
 
-*[ĮKELTI NUOTRAUKĄ: Didelė, aukštos raiškos žaidimo pagrindinio meniu arba įspūdinga žaidimo stalo nuotrauka (Cover image)]*
+[ĮKELTI NUOTRAUKĄ: Pagrindinio meniu nuotrauka]
 
----
+Ši dokumentacija yra išsami projekto techninė ir dizaino enciklopedija. Projektas sukurtas siekiant sujungti tradicinio kazino kortų žaidimo ramybę ir išgyvenimo žanro įtampą. Žaidėjas nėra tik pasyvus kortų traukėjas. Jis privalo tapti strategu. Žaidėjas turi valdyti ribotą biudžetą, priimti kritinius sprendimus dinaminėje parduotuvėje ir ruoštis nuolat sunkėjantiems etapams.
 
-## Apie Projektą ir Žaidimo Viziją
+## Pagrindinės žaidimo savybės
+* **Kortų varikliukas:** Pilnai realizuotos visos standartinės taisyklės. Veikia kortų traukimo, sustojimo, statymo dvigubinimo ir vienodų kortų atskyrimo mechanikos. Tūzų vertė prisitaiko automatiškai.
+* **Dinaminė ekonomika:** Sukurta unikali prekybos sistema. Joje veikia nuolatinė infliacija. Prekių kainos auga su kiekvienu raundu.
+* **Inventoriaus valdymas:** Žaidėjas turi ribotą vietą specialioms kortoms laikyti. Šios kortos suteikia taktinį pranašumą kritinėse situacijose.
+* **Boso raundai:** Griežtai periodiškas sunkumo šuolis. Jis keičia žaidimo vizualiką ir pritaiko mechaninius apribojimus.
+* **Išplėstinis valdymas:** Žaidimą galima pilnai valdyti pele arba klaviatūra. Tai užtikrina greitą ir sklandų žaidimo tempą.
 
-Ši Wiki dokumentacija yra išsami **[Žaidimo Pavadinimas]** projekto techninė ir dizaino enciklopedija. Projektas buvo kuriamas siekiant sujungti du iš pažiūros skirtingus žaidimų pasaulius: tradicinio kazino kortų žaidimo (Blackjack) ramybę bei apskaičiavimą ir *Roguelike* žanrui būdingą įtampą, progresiją bei nuolatinę riziką viską prarasti.
-
-Žaidėjas šiame žaidime nėra tik pasyvus kortų traukėjas. Jis privalo tapti strategu: valdyti savo ribotą biudžetą, priimti kritinius sprendimus dinaminėje parduotuvėje ir ruoštis neišvengiamiems iššūkiams, kuriuos pateikia progresyviai sunkėjantys etapai bei negailestingi „Boso“ raundai.
-
-### Pagrindiniai Žaidimo Bruožai (Key Features)
-* **Klasikinio Blackjack varikliukas:** Pilnai realizuotos taisyklės, įskaitant *Hit, Stand, Double* ir *Split* mechanikas bei adaptyvų Tūzo (1/11) skaičiavimą.
-* **Dinaminė Ekonomika ir Parduotuvė:** Unikali prekybos sistema tarp raundų, reikalaujanti ilgalaikio planavimo. Įdiegta infliacijos sistema, kuri nuolat augina prekių kainas.
-* **Inventoriaus ir Galių (Power-ups) Valdymas:** Taktinis pranašumas suteikiamas per specialias kortas (pvz., gyvybių atstatymą, skydus, dylerio kortų peržiūrą).
-* **Boso Raundų Sistema:** Griežtai periodiškas (kas trečią raundą) sunkumo šuolis, pritaikantis vizualinius pakeitimus ir mechaninius apribojimus (Debuffs).
-* **Išplėstinis Valdymas:** Galimybė žaidimą pilnai valdyti tiek pele, tiek klaviatūros trumpiniais (Shortcuts) užtikrinant sklandų ir greitą (Speedrun-friendly) žaidimo tempą.
-
----
-
-## Wiki Navigacija (Kaip naudotis šia dokumentacija)
-
-Dešinėje esančiame šoniniame meniu (Sidebar) rasite visą projekto struktūrą. Dokumentacija suskirstyta logiškais blokais:
-
-1. **Intro to the game:** Skirta naujiems žaidėjams. Čia aprašoma pagrindinio meniu navigacija, nustatymai ir detali žaidimo vartotojo sąsajos (UI) anatomija.
-2. **Gameplay mechanics:** Gili žaidimo taisyklių, ekonomikos algoritmų ir Power-up kortų veikimo analizė.
-3. **Gameplay Strategies:** Skyrius skirtas *metagame* analizei – kaip efektyviausiai valdyti biudžetą, kada pirkti galias ir kaip ruoštis boso raundams.
-4. **Technical architecture:** Išsami kodo struktūros, modulių (Managers) ir Unity scenų sąveikos dokumentacija.
-5. **Acceptance tests:** Kokybės užtikrinimo (QA) ataskaitos, testavimo scenarijai ir stabilumo įrodymai.
+## Dokumentacijos navigacija
+Dešinėje pusėje esančiame meniu rasite visą projekto struktūrą. Ji suskirstyta į loginius blokus:
+* **Įvadas:** Meniu navigacija, nustatymai ir vartotojo sąsaja.
+* **Mechanikos:** Kortų taisyklės, ekonomikos algoritmai ir specialių kortų veikimas.
+* **Strategijos:** Biudžeto valdymas ir pasiruošimas boso raundams.
+* **Architektūra:** Kodo struktūra, moduliai ir sistemų sąveika.
+* **Testavimas:** Kokybės užtikrinimo ataskaitos ir testavimo scenarijai.
