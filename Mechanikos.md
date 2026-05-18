@@ -26,7 +26,7 @@ Parduotuvėje veikia nematomas saugumo patikrinimas. Žaidėjas privalo turėti 
 
 Ribotas keturių vietų inventorius skatina žaidėją atidžiai rinktis prekes. 
 
-[ĮKELTI NUOTRAUKĄ: Inventoriaus kortų ikonėlės]
+<img width="441" height="127" alt="image" src="https://github.com/user-attachments/assets/a69cb04d-a4ef-4d3a-9718-91d98f3dacc4" />
 
 * **Papildoma gyvybė:** Neužima vietos inventoriuje. Sumokėjus kainą iškart atkuriama viena prarasta širdelė.
 * **Skydas:** Saugoma inventoriuje. Aktyvavus raundo metu, sistema uždeda apsaugą. Pralaimėjus tą raundą pinigai prarandami, tačiau gyvybė išsaugoma.
