@@ -22,6 +22,6 @@ Dešinėje pusėje esančiame meniu rasite visą projekto struktūrą. Ji suskir
 * **Įvadas:** Meniu navigacija, nustatymai ir vartotojo sąsaja.
 * **Mechanikos:** Kortų taisyklės, ekonomikos algoritmai ir specialių kortų veikimas.
 
-* **Strategijos:** Biudžeto valdymas ir pasiruošimas boso raundams.
+* **Žaidimo eiga:** Žaidimo naudojimo principas.
 * **Architektūra:** Kodo struktūra, moduliai ir sistemų sąveika.
 * **Testavimas:** Kokybės užtikrinimo ataskaitos ir testavimo scenarijai.
