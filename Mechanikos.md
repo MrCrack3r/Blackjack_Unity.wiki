@@ -22,16 +22,21 @@ Lentynose kaskart sugeneruojamos atsitiktinės specialios kortos. Gyvybės atsta
 
 Parduotuvėje veikia griežta finansinė validacija. Žaidėjas privalo pasilikti lėšų privalomam sekančio raundo statymui. Jeigu po planuojamo pirkimo likutis tampa per mažas, tranzakcija nedelsiant blokuojama. Ekrane parodomas tekstinis perspėjimas. Šis mechanizmas patikimai apsaugo nuo techninio įstrigimo žaidime.
 
-## Inventorius ir specialios kortos
+## Inventorius ir specialios galios
 
-Ribotas keturių vietų inventorius priverčia žaidėją atidžiai planuoti pirkinius. Žaidėjas negali kaupti visų išteklių vienu metu. 
+Ribotas keturių vietų inventorius priverčia žaidėją atidžiai planuoti pirkinius. Žaidėjas negali kaupti visų išteklių vienu metu. Parduotuvėje galima įsigyti šiuos devynis unikalius elementus:
 
 <img width="407" alt="image" src="https://github.com/user-attachments/assets/ad882a63-1e46-4296-9b14-97182f780c82" />
 
 * **Papildoma gyvybė:** Ši prekė neužima vietos inventoriuje. Sumokėjus nurodytą kainą iškart atkuriama viena prarasta širdelė.
 * **Skydas:** Korta saugoma inventoriuje. Ją aktyvavus sistema uždeda laikiną apsaugą. Pralaimėjus raundą statymas prarandamas, tačiau gyvybė išsaugoma.
-* **Pinigų priedas:** Korta saugoma inventoriuje. Aktyvavus šią galią sugeneruojama atsitiktinė pinigų suma. Ji nedelsiant pridedama prie turimo biudžeto.
-* **Revolveris:** Korta saugoma inventoriuje. Aktyvavus ją savo ėjimo metu, nušaunamas dalintojas ir laimimas handas. Tai suteikia didžiulį taktinį pranašumą.
+* **Pinigų dvigubinimas:** Korta saugoma inventoriuje. Ją aktyvavus sėkmingo raundo pabaigoje jūsų laimėjimas padvigubinamas.
+* **Pinigų maišas:** Korta saugoma inventoriuje. Aktyvavus šią galią sugeneruojama nustatyta pinigų suma. Ji nedelsiant pridedama prie turimo biudžeto.
+* **Kauliukai:** Korta saugoma inventoriuje. Ją panaudojus pritaikomas atsitiktinumo efektas esamai stalo situacijai pakeisti.
+* **Rankos paspaudimas:** Korta saugoma inventoriuje. Ji leidžia taikiai susitarti su dalintoju ir baigti esamą raundą lygiosiomis.
+* **Piliulė:** Korta saugoma inventoriuje. Ją aktyvavus žaidėjui pritaikomas specialus teigiamas efektas.
+* **Revolveris:** Korta saugoma inventoriuje. Ši galia leidžia pašalinti vieną nepageidaujamą kortą nuo žaidimo stalo.
+* **Ėjimo praleidimas:** Korta saugoma inventoriuje. Ji leidžia saugiai pasitraukti iš pavojingo raundo neprarandant nei statymo, nei gyvybės.
 
 Žaidime sukurta lanksti turto valdymo sistema. Esant parduotuvės ekrane žaidėjas gali paspausti ant turimos kortos. Ši korta sėkmingai pašalinama iš inventoriaus. Žaidėjas iškart atgauna pusę jos bazinės vertės atgal į savo biudžetą. Tai leidžia atlaisvinti vietą svarbesniems pirkiniams.
 
