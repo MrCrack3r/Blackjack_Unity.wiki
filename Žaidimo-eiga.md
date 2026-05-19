@@ -14,7 +14,7 @@ Kiekvienas etapas susideda iš aiškiai apibrėžtų žingsnių:
 
 * **Statymas:** Raundas prasideda nuo privalomo statymo. Naudokite ekrane esančius žetonus arba specialų slankiklį norimai sumai pasirinkti. Statymo dydis priklauso nuo jūsų strategijos, tačiau visada privalote pasilikti dalį pinigų ateičiai.
 * **Kortų dalinimas:** Patvirtinus statymą, jūs gaunate dvi atverstas kortas. Dalintojas taip pat gauna dvi kortas, bet viena iš jų lieka užversta. Pagal atverstą dalintojo kortą turite planuoti savo tolesnius veiksmus.
-* **Žaidėjo veiksmai:** Savo ėjimo metu galite traukti papildomą kortą. Pasiekus norimą taškų sumą, galite sustoti ir perduoti eilę dalintojui. Turint palankią situaciją, galima padvigubinti pradinį statymą arba atskirti dvi vienodas kortas į atskiras rankas.
+* **Žaidėjo veiksmai:** Gavus kortas prasideda jūsų ėjimas. Šiuo metu galite aktyvuoti turimas specialias galias iš savo inventoriaus. Pagrindiniams veiksmams atlikti galite traukti papildomą kortą. Pasiekus norimą taškų sumą, galite sustoti ir perduoti eilę dalintojui. Turint palankią situaciją, galima padvigubinti pradinį statymą arba atskirti dvi vienodas kortas į atskiras rankas. 
 * **Dalintojo ėjimas:** Jums sustojus, dalintojas atidengia savo antrąją kortą. Jis privalo traukti papildomas kortas tol, kol surenka bent septyniolika taškų.
 * **Rezultatas:** Laimėjus gaunate piniginį prizą, lygų jūsų statymui. Pralaimėjus prarandate pastatytus pinigus ir vieną širdelę. Surinkus vienodą taškų skaičių skelbiamos lygiosios ir pinigai grąžinami atgal į jūsų biudžetą. Viršijus dvidešimt vieną tašką pralaimite iškart.
 
