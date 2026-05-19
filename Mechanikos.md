@@ -1,44 +1,44 @@
 # Žaidimo mechanikos ir sistemos
 
-Šiame skyriuje aprašomos pamatinės sistemos. Projektas peržengia tradicinio kortų žaidimo ribas. Čia įvesti resursų valdymo, infliacijos ir kintančio sunkumo algoritmai.
+Šiame skyriuje aprašomos pamatinės žaidimo sistemos. Projektas peržengia tradicinio kortų žaidimo ribas. Čia integruoti resursų valdymo, kainų infliacijos ir kintančio sunkumo algoritmai. Šie elementai reikalauja ne tik sėkmės, bet ir loginio planavimo.
 
 ## Bazinė kortų logika
 
-Žaidimo širdis yra tiksliai atkurtas dvidešimt vieno taško varikliukas. Žaidėjas kovoja ne prieš kitus žaidėjus, o prieš algoritmą. 
+Žaidimo pagrindas yra tiksliai atkurtas dvidešimt vieno taško varikliukas. Žaidėjas kovoja tiesiogiai prieš sisteminį dalintojo algoritmą. 
 
-Kortos nuo dviejų iki dešimties vertos savo nominalo. Veidinės kortos vertos dešimt taškų. Algoritmas turi dinaminį tūzo vertinimo metodą. Jis automatiškai priskiria tūzui vieno arba vienuolikos taškų vertę, kad žaidėjas neviršytų limito. 
+Kortos nuo dviejų iki dešimties atitinka savo nominalią vertę. Veidinės kortos visada vertos dešimt taškų. Algoritmas naudoja dinaminį tūzo vertinimo metodą. Sistema automatiškai priskiria jam vieno arba vienuolikos taškų vertę. Tai padeda žaidėjui išvengti per didelio taškų skaičiaus. 
 
-Žaidėjas gali traukti papildomą kortą. Jis gali sustoti ir perduoti eilę dyleriui. Jis gali padvigubinti pradinį statymą, gauti vieną kortą ir baigti ėjimą. Turint vienodas kortas, jas galima atskirti į dvi atskiras rankas.
+Žaidėjas savo ėjimo metu gali traukti papildomą kortą. Jis gali sustoti ir perduoti eilę dalintojui. Žaidėjas gali padvigubinti pradinį statymą. Tokiu atveju jis gauna lygiai vieną kortą ir ėjimas baigiamas. Turint dvi vienodos vertės kortas, jas galima padalinti į dvi atskiras rankas. Tai prideda papildomą statymą ir atveria naujas taktines galimybes.
 
 ## Parduotuvė ir ekonomika
 
-Po kiekvieno sėkmingo raundo sistema užkrauna parduotuvės ekraną. Tai vieta strateginiams sprendimams priimti.
+Po kiekvieno laimėto raundo atidaromas parduotuvės ekranas. Čia priimami svarbiausi strateginiai sprendimai.
 
-<img width="1060" height="589" alt="image" src="https://github.com/user-attachments/assets/09f0c2f9-2761-4038-af44-ffcf420c64e1" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/09f0c2f9-2761-4038-af44-ffcf420c64e1" />
 
-Lentynose sugeneruojamos atsitiktinės specialios kortos. Gyvybės atstatymo prekė visada turi garantuotą ir pastovią vietą. 
+Lentynose kaskart sugeneruojamos atsitiktinės specialios kortos. Gyvybės atstatymo prekė yra išimtis. Ji visada turi garantuotą ir pastovią vietą. 
 
-Siekiant išlaikyti iššūkį vėlesniuose etapuose, veikia infliacijos algoritmas. Su kiekvienu nauju raundu visų prekių kaina išauga nustatytu procentu. Atidėlioti naudingų kortų pirkimą ateičiai yra finansiškai nenaudinga.
+Žaidime integruotas nuolatinis infliacijos algoritmas. Jis padeda išlaikyti aukštą iššūkio lygį. Su kiekvienu nauju raundu visų prekių kaina išauga nustatytu procentu. Dėl šios priežasties atidėlioti naudingų prekių pirkimą yra finansiškai žalinga.
 
-Parduotuvėje veikia nematomas saugumo patikrinimas. Žaidėjas privalo turėti pinigų sekančio raundo pradiniam statymui. Jeigu po planuojamo pirkimo likutis bus per mažas, tranzakcija blokuojama. Žaidėjui rodomas perspėjimas. Tai apsaugo nuo įstrigimo žaidime.
+Parduotuvėje veikia griežta finansinė validacija. Žaidėjas privalo pasilikti lėšų privalomam sekančio raundo statymui. Jeigu po planuojamo pirkimo likutis tampa per mažas, tranzakcija nedelsiant blokuojama. Ekrane parodomas tekstinis perspėjimas. Šis mechanizmas patikimai apsaugo nuo techninio įstrigimo žaidime.
 
 ## Inventorius ir specialios kortos
 
-Ribotas keturių vietų inventorius skatina žaidėją atidžiai rinktis prekes. 
+Ribotas keturių vietų inventorius priverčia žaidėją atidžiai planuoti pirkinius. Žaidėjas negali kaupti visų išteklių vienu metu. 
 
-<img width="407" height="127" alt="image" src="https://github.com/user-attachments/assets/ad882a63-1e46-4296-9b14-97182f780c82" />
+<img width="407" alt="image" src="https://github.com/user-attachments/assets/ad882a63-1e46-4296-9b14-97182f780c82" />
 
-* **Papildoma gyvybė:** Neužima vietos inventoriuje. Sumokėjus kainą iškart atkuriama viena prarasta širdelė.
-* **Skydas:** Saugoma inventoriuje. Aktyvavus raundo metu, sistema uždeda apsaugą. Pralaimėjus tą raundą pinigai prarandami, tačiau gyvybė išsaugoma.
-* **Pinigų priedas:** Saugoma inventoriuje. Aktyvavus pridedama atsitiktinė pinigų suma prie žaidėjo biudžeto.
-* **Dylerio peržiūra:** Saugoma inventoriuje. Aktyvavus savo ėjimo metu, užversta dylerio korta laikinai atidengiama. Tai suteikia didžiulį informacinį pranašumą.
+* **Papildoma gyvybė:** Ši prekė neužima vietos inventoriuje. Sumokėjus nurodytą kainą iškart atkuriama viena prarasta širdelė.
+* **Skydas:** Korta saugoma inventoriuje. Ją aktyvavus sistema uždeda laikiną apsaugą. Pralaimėjus raundą statymas prarandamas, tačiau gyvybė išsaugoma.
+* **Pinigų priedas:** Korta saugoma inventoriuje. Aktyvavus šią galią sugeneruojama atsitiktinė pinigų suma. Ji nedelsiant pridedama prie turimo biudžeto.
+* **Dalintojo peržiūra:** Korta saugoma inventoriuje. Aktyvavus ją savo ėjimo metu, užversta dalintojo korta laikinai atidengiama. Tai suteikia didžiulį taktinį pranašumą.
 
-Sukurta lanksti inventoriaus valdymo sistema. Parduotuvės ekrane žaidėjas gali paspausti ant turimos kortos. Korta sunaikinama, o žaidėjas atgauna pusę jos vertės tiesiai į biudžetą.
+Žaidime sukurta lanksti turto valdymo sistema. Esant parduotuvės ekrane žaidėjas gali paspausti ant turimos kortos. Ši korta sėkmingai pašalinama iš inventoriaus. Žaidėjas iškart atgauna pusę jos bazinės vertės atgal į savo biudžetą. Tai leidžia atlaisvinti vietą svarbesniems pirkiniams.
 
 ## Boso raundai
 
-Žaidimo algoritmas nuolat stebi raundų skaičių. Pagrindinis išgyvenimo elementas yra periodiškas sunkumo padidėjimas kas tris raundus.
+Žaidimo eigos algoritmas nuolat seka žaistų raundų skaičių. Svarbiausias išgyvenimo elementas yra griežtai periodiškas sunkumo šuolis. Jis įvyksta lygiai kas tris raundus.
 
-<img width="1077" height="608" alt="image" src="https://github.com/user-attachments/assets/659d62ee-d8e0-414c-b260-478c29d0d107" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/659d62ee-d8e0-414c-b260-478c29d0d107" />
 
-Prasidėjus boso raundui sistema pakeičia scenos apšvietimą ir parodo įspėjamąjį tekstą. Žaidėjas iškart supranta pasikeitusias taisykles. Šiame etape pritaikomas algoritminis apribojimas. Žaidėjui gali būti uždrausta dvigubinti statymą. Sistema gali pakeisti lygiųjų taisyklę ir automatiškai priskirti pergalę dyleriui. Išgyvenus šį etapą taisyklės ir vizualiniai efektai grąžinami į normalią būseną.
+Prasidėjus sunkiam etapui sistema kardinaliai pakeičia scenos vizualiką. Ekrane parodomas ryškus įspėjamasis tekstas. Žaidėjas akimirksniu supranta apie padidėjusį pavojų. Šiame raunde pritaikomas atsitiktinis loginis apribojimas. Žaidėjui gali būti visiškai uždrausta dvigubinti statymą. Sistema taip pat gali pakeisti lygiųjų taisyklę. Tokiu atveju surinkus vienodą taškų skaičių pergalė automatiškai priskiriama dalintojui. Sėkmingai išgyvenus šį iššūkį visos taisyklės ir aplinkos spalvos grąžinamos į normalią būseną.
