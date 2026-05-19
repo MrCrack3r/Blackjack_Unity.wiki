@@ -40,7 +40,9 @@ Prasidėjus sunkiam etapui iškart pasikeičia aplinkos spalvos. Jums pritaikomi
 
 Žaidimą visada pradedate su trimis gyvybėmis. Praradus paskutinę širdelę žaidimo sesija baigiasi iškart. Ekrane parodomas jūsų pasiektas raundų skaičius ir didžiausias turėtas biudžetas. Šie asmeniniai rekordai išsaugomi kompiuterio atmintyje automatiškai. Naujo žaidimo metu galite bandyti pagerinti savo ankstesnius pasiekimus.
 
-<img width="1191" height="667" alt="image" src="https://github.com/user-attachments/assets/5896e047-24de-4244-af0f-ef4ee3ff00d5" />
+Žaidimo "End Screen" scenos vaizdas.
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/5896e047-24de-4244-af0f-ef4ee3ff00d5" />
 
-<img width="1182" height="662" alt="image" src="https://github.com/user-attachments/assets/fe1e2216-fefa-41f0-afae-ce4553a8043f" />
+Statistikos scenos vaizdas.
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/fe1e2216-fefa-41f0-afae-ce4553a8043f" />
 
