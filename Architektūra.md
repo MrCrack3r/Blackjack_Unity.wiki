@@ -30,7 +30,7 @@ Projektas sukurtas naudojant Unity žaidimų variklį ir C sharp programavimo ka
 
 **Eigos valdiklis**
 
-Tai svarbiausias komponentas išgyvenimo elementams užtikrinti. Jis nesunaikinamas keičiant scenas. Jis saugo žaidėjo biudžetą ir gyvybių skaičių visos sesijos metu. Kiekvieno naujo raundo pradžioje jis atlieka patikrinimą. Jei raundo numeris dalijasi iš trijų be liekanos, jis siunčia signalą aktyvuoti boso aplinką ir modifikatorius.
+Tai svarbiausias komponentas išgyvenimo elementams užtikrinti. Jis saugo žaidėjo biudžetą ir gyvybių skaičių visos sesijos metu. Kiekvieno naujo raundo pradžioje jis atlieka patikrinimą. Jei raundo numeris dalijasi iš trijų be liekanos, jis siunčia signalą aktyvuoti boso aplinką ir modifikatorius.
 
 
 
