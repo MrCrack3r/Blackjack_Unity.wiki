@@ -1,6 +1,6 @@
 # Įvadas ir vartotojo sąsaja
 
-Sėkmingas žaidimo dizainas prasideda nuo intuityvaus valdymo. Šiame puslapyje aprašoma, kaip žaidėjas sąveikauja su žaidimo sistemomis per meniu ir žaidimo stalo ekraną.
+Šiame puslapyje aprašoma, kaip žaidėjas sąveikauja su žaidimo sistemomis per meniu ir žaidimo stalo ekraną.
 
 ## Pagrindinis meniu
 
