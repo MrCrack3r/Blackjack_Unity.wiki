@@ -31,7 +31,7 @@ Ribotas keturių vietų inventorius priverčia žaidėją atidžiai planuoti pir
 * **Papildoma gyvybė:** Ši prekė neužima vietos inventoriuje. Sumokėjus nurodytą kainą iškart atkuriama viena prarasta širdelė.
 * **Skydas:** Korta saugoma inventoriuje. Ją aktyvavus sistema uždeda laikiną apsaugą. Pralaimėjus raundą statymas prarandamas, tačiau gyvybė išsaugoma.
 * **Pinigų priedas:** Korta saugoma inventoriuje. Aktyvavus šią galią sugeneruojama atsitiktinė pinigų suma. Ji nedelsiant pridedama prie turimo biudžeto.
-* **Dalintojo peržiūra:** Korta saugoma inventoriuje. Aktyvavus ją savo ėjimo metu, užversta dalintojo korta laikinai atidengiama. Tai suteikia didžiulį taktinį pranašumą.
+* **Revolveris:** Korta saugoma inventoriuje. Aktyvavus ją savo ėjimo metu, nušaunamas dalintojas ir laimimas handas. Tai suteikia didžiulį taktinį pranašumą.
 
 Žaidime sukurta lanksti turto valdymo sistema. Esant parduotuvės ekrane žaidėjas gali paspausti ant turimos kortos. Ši korta sėkmingai pašalinama iš inventoriaus. Žaidėjas iškart atgauna pusę jos bazinės vertės atgal į savo biudžetą. Tai leidžia atlaisvinti vietą svarbesniems pirkiniams.
 
